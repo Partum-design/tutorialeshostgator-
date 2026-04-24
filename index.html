@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tutorial: Setup Dominio y Correo | Partum Design</title>
+    <!-- Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="logo-container">
+                <i class="fa-solid fa-rocket logo-icon"></i>
+                <h2>Partum<span>Tutorials</span></h2>
+            </div>
+            <nav class="nav-menu">
+                <a href="#step-1" class="nav-link active"><i class="fa-solid fa-envelope-open-text"></i> Acceso a Titan Mail</a>
+                <a href="#step-2" class="nav-link"><i class="fa-solid fa-user-plus"></i> Crear Correo Cliente</a>
+                <a href="#step-3" class="nav-link"><i class="fa-solid fa-search"></i> Buscar Dominio</a>
+                <a href="#step-4" class="nav-link"><i class="fa-solid fa-cart-shopping"></i> Comprar Dominio</a>
+                <a href="#step-5" class="nav-link"><i class="fa-solid fa-address-card"></i> Crear Cuenta Hosting</a>
+                <a href="#step-6" class="nav-link"><i class="fa-solid fa-credit-card"></i> Pago por Proyecto</a>
+            </nav>
+            <div class="sidebar-footer">
+                <p>Uso Interno Administrativo</p>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="content-area">
+            <header class="main-header">
+                <div class="header-content">
+                    <h1>Instalación de WordPress y Compra de Dominio en HostGator</h1>
+                    <p>Sigue los pasos a continuación para realizar el proceso de adquisición correctamente para cada nuevo cliente.</p>
+                </div>
+            </header>
+
+            <div class="steps-container">
+                <!-- Step 1 -->
+                <section id="step-1" class="step-card">
+                    <div class="step-header">
+                        <div class="step-number">1</div>
+                        <h2>Acceso a Titan Mail</h2>
+                    </div>
+                    <div class="step-body">
+                        <p>El portal web requerirá un código de acceso. Para obtenerlo, debes ingresar a la plataforma de correos de HostGator (Titan).</p>
+                        
+                        <a href="https://titan.hostgator.mx/mail/" target="_blank" class="external-link">
+                            Ir a Titan Mail <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+
+                        <div class="credential-box">
+                            <div class="field">
+                                <span class="label">Correo:</span>
+                                <code id="host-email">hosting@partumdesign.agency</code>
+                                <button class="copy-btn" data-target="host-email" title="Copiar correo"><i class="fa-regular fa-copy"></i> Copiar</button>
+                            </div>
+                            <div class="field">
+                                <span class="label">Contraseña:</span>
+                                <code id="host-pass">P4rtUm4gency020597!;</code>
+                                <button class="copy-btn" data-target="host-pass" title="Copiar contraseña"><i class="fa-regular fa-copy"></i> Copiar</button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Step 2 -->
+                <section id="step-2" class="step-card">
+                    <div class="step-header">
+                        <div class="step-number">2</div>
+                        <h2>Crear Correo para el Cliente</h2>
+                    </div>
+                    <div class="step-body">
+                        <p>Una vez dentro, navega a la sección de correos y crea un nuevo correo usando el nombre del negocio del cliente. Debe quedar de la siguiente forma:</p>
+                        
+                        <div class="highlight-text">
+                            <i class="fa-solid fa-at"></i> cliente@partum-hosting.com
+                        </div>
+
+                        <div class="alert-box tip">
+                            <i class="fa-solid fa-lightbulb"></i>
+                            <div>
+                                <strong>Tip:</strong> Puedes generar la contraseña de este nuevo correo en automático, pero es <b>obligatorio guardarla</b> y tener un respaldo seguro.
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Step 3 -->
+                <section id="step-3" class="step-card">
+                    <div class="step-header">
+                        <div class="step-number">3</div>
+                        <h2>Revisar Disponibilidad del Dominio</h2>
+                    </div>
+                    <div class="step-body">
+                        <p>Averiguar si el dominio deseado por el cliente está disponible para el registro.</p>
+                        
+                        <a href="https://www.hostgator.mx/dominios" target="_blank" class="external-link">
+                            Buscador de Dominios HostGator <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+
+                        <div class="alert-box warning">
+                            <i class="fa-solid fa-triangle-exclamation"></i>
+                            <div>
+                                <strong>Importante sobre extensiones:</strong> Ofrece proactivamente extensiones <code>.com</code> o <code>.com.mx</code>. En caso de que el cliente requiera la extensión <code>.mx</code>, coméntale que cuenta con un <b>costo extra</b> justificado.
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Step 4 -->
+                <section id="step-4" class="step-card">
+                    <div class="step-header">
+                        <div class="step-number">4</div>
+                        <h2>Proceso de Compra y Cupones</h2>
+                    </div>
+                    <div class="step-body">
+                        <p>Con el dominio aprobado y seleccionado, procede a agregar un plan de hosting al carrito para continuar.</p>
+
+                        <div class="checklist">
+                            <div class="check-item">
+                                <i class="fa-solid fa-check"></i> El plazo por defecto es de 2 años. Selecciónalo para cambiarlo obligatoriamente a <b>1 Año</b>.
+                            </div>
+                            <div class="check-item">
+                                <i class="fa-solid fa-check"></i> En la sección de carrito de compras, aplica el siguiente cupón de descuento:
+                            </div>
+                        </div>
+
+                        <div class="credential-box coupon-box">
+                            <div class="field">
+                                <span class="label">Cupón de promoción:</span>
+                                <code id="promo-code" class="promo">OFF73PERSONAL26</code>
+                                <button class="copy-btn primary-btn" data-target="promo-code" title="Copiar cupón">
+                                    <i class="fa-regular fa-copy"></i> Copiar Cupón
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Step 5 -->
+                <section id="step-5" class="step-card">
+                    <div class="step-header">
+                        <div class="step-number">5</div>
+                        <h2>Creación de Cuenta HostGator</h2>
+                    </div>
+                    <div class="step-body">
+                        <p>Tras aplicar los cupones y los plazos, el sistema pedirá crear una cuenta.</p>
+
+                        <ul class="styled-list">
+                            <li>Usa el mismo <b>correo</b> creado en el paso 2 (<code>cliente@partum-hosting.com</code>).</li>
+                            <li>Recomendamos colocar la <b>misma contraseña</b> generada para dicho correo, facilitando el acceso interno.</li>
+                            <li>Asegúrate de remover servicios <b>extras</b> que HostGator intente añadir. (Sin protección de dominio, sin planes de correo adicionales).</li>
+                        </ul>
+
+                        <div class="cost-verification">
+                            <span>El ticket final deberá ser entre:</span>
+                            <h2>$294 y $350 MXN</h2>
+                            <p>Si el monto excede esto, revisa que estableciste "1 año", que el cupón esté aplicado y que no haya extras añadidos.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Step 6 -->
+                <section id="step-6" class="step-card">
+                    <div class="step-header">
+                        <div class="step-number">6</div>
+                        <h2>Métodos de Pago y Finalización</h2>
+                    </div>
+                    <div class="step-body">
+                        <p>Con todo validado en el total del carrito, el último paso será la liquidación de la compra.</p>
+
+                        <div class="alert-box info">
+                            <i class="fa-solid fa-credit-card"></i>
+                            <div>
+                                <strong>Tarjeta de Pago:</strong> Para el pago se te dará una tarjeta temporal por proyecto. Si no te ha sido proporcionada previamente, por favor <b>solicítala a tu superior</b> antes de proceder con el cargo.
+                            </div>
+                        </div>
+
+                        <p class="success-text"><i class="fa-solid fa-circle-check"></i> Hasta aquí concluimos con la adquisición del dominio e instalación de WordPress del cliente.</p>
+                    </div>
+                </section>
+                
+                <footer class="app-footer">
+                    &copy; 2026 Partum Design Agency - Documentación y Procesos Internos
+                </footer>
+
+            </div>
+        </main>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
